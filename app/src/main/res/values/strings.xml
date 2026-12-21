@@ -1,4 +1,9 @@
+
 <resources>
+    <string name="timer_initial">Timer: 0</string>
+    <string name="score_initial">Score: 0</string>
+    <string name="game_title">Whack-a-Mole</string>
+    <string name="mole_hole">Mole hole</string>
     <string name="app_name">AssignmentTwo</string>
     <string name="play_game">Play Game</string>
     <string name="leaderboard">Leaderboard</string>
