@@ -6,6 +6,8 @@ import android.os.Handler;
 import android.os.Looper;
 import android.widget.ImageView;
 import android.widget.TextView;
+import android.app.Activity;
+import android.content.Intent;
 
 import java.util.ArrayList;
 import java.util.Random;
@@ -106,6 +108,24 @@ public class GameLogic {
                 updateTimerText();
 
                 stopGame();
+
+                // Transfer the final score to PlayerActivity.
+                Intent intent = new Intent(
+                        context,
+                        PlayerActivity.class
+                );
+
+                intent.putExtra(
+                        PlayerActivity.EXTRA_SCORE,
+                        currentScore
+                );
+
+                context.startActivity(intent);
+
+                // Remove GameActivity from the back stack.
+                if (context instanceof Activity) {
+                    ((Activity) context).finish();
+                }
             }
         };
 

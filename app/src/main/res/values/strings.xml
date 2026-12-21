@@ -1,4 +1,6 @@
 <resources>
+    <string name="name_required">Please enter your name</string>
+    <string name="avatar_required">Please select an avatar colour</string>
     <string name="timer_format">Time: %1$d</string>
     <string name="score_format">Score: %1$d</string>
     <string name="player_avatar">Player avatar</string>
