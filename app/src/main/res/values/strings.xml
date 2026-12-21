@@ -1,5 +1,13 @@
-
 <resources>
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+    <string name="submit">Submit</string>
     <string name="timer_initial">Timer: 0</string>
     <string name="score_initial">Score: 0</string>
     <string name="game_title">Whack-a-Mole</string>
