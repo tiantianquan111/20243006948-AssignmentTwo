@@ -28,9 +28,15 @@ public class MainActivity extends AppCompatActivity {
                 });
     }
 
-    // Open the game screen when Play Game is clicked.
+    // Open the game screen.
     public void onClickPlay(View view) {
         Intent intent = new Intent(this, GameActivity.class);
+        startActivity(intent);
+    }
+
+    // Open the leaderboard screen.
+    public void onClickLeaderboard(View view) {
+        Intent intent = new Intent(this, LeaderboardActivity.class);
         startActivity(intent);
     }
 }

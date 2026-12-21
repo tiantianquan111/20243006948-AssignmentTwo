@@ -1,4 +1,5 @@
 <resources>
+    <string name="player_avatar">Player avatar</string>
     <string name="enter_name">Enter name</string>
     <string name="avatar_colour">Avatar Colour</string>
     <string name="avatar_grey">Grey</string>
